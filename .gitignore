@@ -1,0 +1,10 @@
+node_modules/
+.next/
+*.avi
+*.png
+*.jpg
+*.mp4
+*.mov
+.env
+.env.local
+.DS_Store

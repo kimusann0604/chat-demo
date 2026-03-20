@@ -1,0 +1,94 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  position: absolute;
+  top: 6px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  justify-content: center;
+}
+
+/* ゲージバー */
+.gaugeOuter {
+  width: 140px;
+  height: 18px;
+  background: #f0f0f0;
+  border-radius: 40px;
+  border: 2px solid #e0e0e0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.gaugeFill {
+  height: 100%;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #FFE44D, #FFD54F, #FFB74D, #FF8A80, #F48FB1);
+  transition: width 0.4s ease;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.heartIcon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.coinIcon {
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.labelTeal {
+  color: #4DB6AC;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.valueDark {
+  color: #333;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.plusBlue {
+  color: #42A5F5;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.menuBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  right: 8px;
+  top: 0;
+}
+
+.menuBtn:hover {
+  background: #f0f0f0;
+}
+
+.menuLabel {
+  font-size: 8px;
+  color: #666;
+  margin-top: 1px;
+  line-height: 1;
+}

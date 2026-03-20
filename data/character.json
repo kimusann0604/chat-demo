@@ -1,0 +1,13 @@
+{
+  "id": "nishizono-tsukuru",
+  "name": "青山夏生",
+  "level": 0,
+  "cp": 256,
+  "heartGauge": 3,
+  "videoSrc": "/character.webm",
+  "greetingMessages": [
+    { "text": "はじめまして♪", "hasAudio": false },
+    { "text": "きみのなまえ教えて！", "hasAudio": true }
+  ],
+  "fallbackResponse": "ありがとう！もっとお話しよう♪"
+}
